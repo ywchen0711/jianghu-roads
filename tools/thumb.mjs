@@ -1,0 +1,21 @@
+// The 960x540 thumbnail: the lantern festival at the drum tower, a sword-qi in flight, the title.
+import { launch, ROOT } from './lib.mjs';
+import { execFileSync } from 'child_process';
+const T = await launch({ w: 1920, h: 1080 });
+const { ev, page } = T;
+await ev(() => { localStorage.clear(); const J = window.__jh; J.newGame(2); J.talkThrough(); J.god(true); J.level(10); J.S.flags.gu_talked = true; J.tp('tianjing', 1620);
+  J.step(5); J.arena(); J.step(120); const b = J.G.boss; b.x = 1905; b.face = -1; b.mv = { name: 'thrust', t: 0, ph: 'wind', n: 0 }; b.cd = 9;
+  J.G.enemies.filter((e) => !e.boss).forEach((e, i) => { e.x = [1990, 2060, 1700][i] || 2100; e.st = 'chase'; });
+  J.G.p.x = 1800; J.G.p.face = 1; J.S.qi = 100; J.G.time = 4.6; J.press('qi'); J.step(12); J.G.boss.x = 1905; J.G.cam = 1700; J.G.camT = 1700;
+  J.UI.cols = null; J.UI.thumb = true; J.G.toasts.length = 0; J.G.texts.length = 0; });
+await T.wait(200);
+await ev(() => { const J = window.__jh, G = J.G, C = J.S; G.cam = 1690; G.time = 4.0;
+  G.p.st = 'qi'; G.p.anim = 'attack'; G.p.frame = 3; G.p.x = 1790; G.p.face = 1;
+  const b = G.boss; b.anim = 'attack'; b.frame = 3; b.x = 1915; b.face = -1; b.mv = null;
+  const q = { mid: '#30c8f0', outer: '#18a8e0', light: '#b8f4ff', dark: '#0a5a7a' };
+  G.projs.length = 0; G.projs.push({ kind: 'qi', owner: 'p', x: 1862, y: G.p.y - 26, vx: 330, vy: 0, ang: 0, dmg: 0, life: 1, r: 13, hitList: new Set(), q, t: 0.3 });
+  J.render(); });
+await page.screenshot({ path: ROOT + '/shots/thumb_full.png' });
+execFileSync('python', ['-c', `from PIL import Image; im=Image.open(r'${ROOT}/shots/thumb_full.png').convert('RGB').resize((960,540), Image.LANCZOS); im.save(r'${ROOT}/thumb.jpg', quality=90)`]);
+console.log('errors:', T.errors.length ? T.errors : 'none');
+await T.browser.close();
