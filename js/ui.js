@@ -486,7 +486,7 @@ const CREDITS = [
   ['江湖路', 'Jianghu Roads'], ['', ''], ['美術', 'Art'], ['Luis Zuno (@ansimuz)', 'Gothicvania 系列與山林背景（CC0）'],
   ['人物', 'Characters'], ['《劍氣》的二十位俠客與對手', '以 ansimuz 的哥德劍士為底，換色並以程式畫上斗笠、髮髻與兵器'], ['', ''],
   ['音樂', 'Music'], ['Kevin MacLeod (incompetech.com)', 'CC-BY 4.0'], ['Hitctrl・el-corleo・FoxSynergy・peastman・Machine', 'CC-BY 3.0'], ['migfus20・spenceryk99 (Spencer Y.K.)', 'CC-BY 4.0'], ['Jonathan Shaw (InspectorJ, www.jshaw.co.uk)', 'CC-BY 3.0'],
-  ['Tsorthan Grove・TAD・Emma_MA', 'CC0'], ['字型', 'Font'], ['LXGW WenKai TC（霞鶩文楷）', 'SIL OFL 1.1'], ['', ''], ['完整名單見 CREDITS.md', ''], ['', ''], ['感謝遊玩', 'Thank you for playing'],
+  ['Tsorthan Grove・TAD・Emma_MA', 'CC0'], ['字型', 'Font'], ['源雲明體 GenWanMin2 TW（ButTaiwan）', 'SIL OFL 1.1'], ['', ''], ['完整名單見 CREDITS.md', ''], ['', ''], ['感謝遊玩', 'Thank you for playing'],
 ];
 export function drawEnding(t) {
   const size = fs(8, 15), y0 = H + size * 2 - t * size * 1.8;

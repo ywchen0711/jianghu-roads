@@ -35,5 +35,5 @@ export function crescent(g, cx, cy, Rr, th, ang, color, alpha, squash = 0.8) {
   }
   g.globalAlpha = a0;
 }
-export const KAI = '"LXGW WenKai TC","DFKai-SB","BiauKai","Kaiti TC","STKaiti","KaiTi","TW-Kai","Noto Serif TC","Noto Serif CJK TC","Songti TC","PMingLiU",serif';
-export const SANS = '"Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sans-serif';
+export const KAI = '"JianghuMing","DFKai-SB","BiauKai","Kaiti TC","STKaiti","KaiTi","TW-Kai","Noto Serif TC","Noto Serif CJK TC","Songti TC","PMingLiU",serif';
+export const SANS = '"JianghuMing","Noto Sans TC","Microsoft JhengHei","PingFang TC","Heiti TC",sans-serif';

@@ -79,8 +79,9 @@ towers, the temple hall, pagodas, the sea, the ground strips, the sword-qi, spar
 
 ## Font
 
-**LXGW WenKai TC（霞鶩文楷 TC）** by LXGW, SIL Open Font License 1.1, loaded from Google Fonts
-(<https://fonts.google.com/specimen/LXGW+WenKai+TC>). Where it cannot load, the system's Kaiti / serif fonts are used.
+**源雲明體 GenWanMin2 TW** (Regular and SemiBold) by ButTaiwan, based on Adobe's Source Han Serif, SIL Open Font
+License 1.1 (<https://github.com/ButTaiwan/genwan-font>; licence text in `assets/fonts/OFL.txt`). An old-woodblock-print
+style Ming for a classical look. Subset to the characters the game uses (`tools/fonts.py`) and self-hosted as WOFF2.
 
 ## Sound effects
 

@@ -1,5 +1,7 @@
 // 江湖路 Jianghu Roads — boot, the frame loop, the story's events and the hooks for scripted tests (window.__jh).
 import { VW, VH, canvas, clamp } from './util.js';
+// the classical font is drawn on a canvas, so ask for both weights up front (the canvas redraws every frame once they arrive)
+if (document.fonts) for (const w of [400, 700]) document.fonts.load(`${w} 16px JianghuMing`, '江湖路').catch(() => {});
 import { held, hit, pollPad, bindPointer, endFrame, simHold, simPress, touch } from './input.js';
 import * as AU from './audio.js';
 import { loadArt } from './art.js';
